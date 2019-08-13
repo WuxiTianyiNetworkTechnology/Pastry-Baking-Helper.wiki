@@ -1,1 +1,1 @@
-Welcome to the Vaccination-Helper wiki!
+Welcome to the Stray Dog Helper wiki!

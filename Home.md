@@ -1,1 +1,1 @@
-Welcome to the Stray Dog Helper wiki!
+Welcome to the Pastry Baking Helper wiki!

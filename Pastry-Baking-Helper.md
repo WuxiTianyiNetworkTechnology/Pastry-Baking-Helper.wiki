@@ -1,0 +1,1 @@
+Pastry Baking Helper is a great way to help baking novices manage and record the time and heat required for pastry baking. Common snacks built into the app give novices a better understanding of the baking temperatures required at different stages of the pastry baking process.

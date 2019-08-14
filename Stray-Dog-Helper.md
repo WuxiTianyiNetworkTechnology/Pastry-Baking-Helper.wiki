@@ -1,3 +1,0 @@
-Stray Dog Helper allows you to better interact with stray dogs or new home dogs. Scientific research shows that the dogs have different food intakes according to their gender, age and weather. If you can meet the basic food needs of stray dogs, you can make them closer to you, and regular feeding can also make stray dogs have Good eating habits can also save food. 
-
-Tips : Please ensure that the dog you are facing does not have abnormal behavior before engaging in feeding and other interactions.
